@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio professionnel : administration des systèmes, réseaux et sécurité informatique.">
+    <title>Portfolio_ASSR | Administration informatique</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#accueil" class="logo">Portfolio<span>_ASSR</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Ouvrir le menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#profil">Présentation</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="accueil">
+            <div class="container hero-content">
+                <p class="eyebrow">PORTFOLIO PROFESSIONNEL</p>
+
+                <h1>Administration des<br>
+                    <span>Systèmes et Réseaux</span>
+                </h1>
+
+                <p class="hero-description">
+                    Bienvenue sur mon portfolio consacré à l'administration
+                    des systèmes informatiques, aux réseaux et à la sécurité
+                    des infrastructures.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn btn-primary">
+                        Découvrir mes projets
+                    </a>
+                    <a href="#profil" class="btn btn-secondary">
+                        Ma présentation
+                    </a>
+                </div>
+
+                <div class="terminal">
+                    <p><span class="terminal-green">user@Portfolio_ASSR</span>:~$ whoami</p>
+                    <p>Étudiant en Licence Administration Systèmes et Réseaux</p>
+                    <p><span class="terminal-green">user@Portfolio_ASSR</span>:~$ status</p>
+                    <p class="terminal-blue">
+                        Apprentissage, laboratoire et projets techniques.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="profil">
+            <div class="container">
+                <p class="eyebrow">PRÉSENTATION</p>
+                <h2>Mon profil</h2>
+
+                <div class="profile-card">
+                    <div class="profile-icon">01</div>
+
+                    <div>
+                        <h3>Administration des systèmes et réseaux</h3>
+
+                        <p>
+                            Actuellement en Licence Administration Systèmes et
+                            Réseaux, je développe mes compétences dans
+                            l'installation, la configuration, l'administration
+                            et la sécurisation des infrastructures informatiques.
+                        </p>
+
+                        <p>
+                            Ce portfolio rassemble mes travaux pratiques,
+                            mes projets réalisés en laboratoire, mes scripts
+                            et les compétences techniques développées au cours
+                            de ma formation.
+                        </p>
+
+                        <p class="notice">
+                            Les projets présentés sont des travaux pratiques
+                            personnels et des mises en situation en laboratoire,
+                            sauf indication contraire.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="competences">
+            <div class="container">
+                <p class="eyebrow">ENVIRONNEMENT TECHNIQUE</p>
+                <h2>Mes compétences</h2>
+
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <span class="skill-number">01</span>
+                        <h3>Systèmes</h3>
+                        <p>Linux, Ubuntu Server, Windows Server et Active Directory.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">02</span>
+                        <h3>Réseaux</h3>
+                        <p>TCP/IP, VLAN, routage, DNS, DHCP, SSH et VPN.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">03</span>
+                        <h3>Sécurité</h3>
+                        <p>Pare-feu, certificats, TLS, gestion des droits et durcissement.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">04</span>
+                        <h3>Supervision</h3>
+                        <p>Zabbix, surveillance des services et analyse des journaux.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">05</span>
+                        <h3>Scripting</h3>
+                        <p>Bash, Python et automatisation des tâches d'administration.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">06</span>
+                        <h3>Services et stockage</h3>
+                        <p>Apache, LAMP, Samba, partage de fichiers et sauvegardes.</p>
+                    </article>
+                </div>
+
+                <p class="small-note">
+                    Cette liste présente les domaines travaillés dans les projets.
+                    Elle sera adaptée au fur et à mesure des réalisations pratiques.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="projets">
+            <div class="container">
+                <p class="eyebrow">TRAVAUX PRATIQUES</p>
+                <h2>Mes projets</h2>
+
+                <p class="section-intro">
+                    Dix projets autour de l'administration des systèmes,
+                    des réseaux, de la sécurité et de l'automatisation.
+                </p>
+
+                <div class="project-toolbar">
+                    <label class="sr-only" for="project-search">
+                        Rechercher un projet
+                    </label>
+
+                    <input
+                        type="search"
+                        id="project-search"
+                        placeholder="Rechercher un projet..."
+                    >
+
+                    <span id="project-count" class="project-count">
+                        10 projets
+                    </span>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+
+                    <article class="project-card" data-search="linux bash administration serveur">
+                        <span class="project-tag">LINUX</span>
+                        <span class="project-id">01</span>
+                        <h3>Administration Linux et Bash</h3>
+                        <p>Gestion des utilisateurs, permissions, SSH et automatisation avec Bash.</p>
+                        <a href="../pojets/01-linux-bash.md">Consulter le projet →</a>
+                    </article>
+
+                    <article class="project-card" data-search="réseau vlan routage packet tracer">
+                        <span class="project-tag">RÉSEAUX</span>
+                        <span class="project-id">02</span>
+                        <h3>Infrastructure réseau et VLAN</h3>
+                        <p>Segmentation réseau, VLAN, trunk et routage inter-VLAN.</p>
+                        <a href="../pojets/02-vlan-reseau.md">Consulter le projet →</a>
+                    </article>
+
+                    <article class="project-card" data-search="lamp apache mariadb php web">
+                        <span class="project-tag">SERVEUR WEB</span>
+                        <span class="project-id">03</span>
+                        <h3>Serveur web LAMP</h3>
+                        <p>Installation et configuration de Linux, Apache, MariaDB et PHP.</p>
+                        <a href="../pojets/03-serveur-lamp.md">Consulter le projet →</a>
+                    </article>
+
+                    <article class="project-card" data-search="windows server active directory dns gpo">
+                        <span class="project-tag">WINDOWS</span>
+                        <span class="project-id">04</span>
+                        <h3>Windows Server et Active Directory</h3>
+                        <p>Gestion du domaine, utilisateurs, groupes, DNS et stratégies GPO.</p>
+                        <a href="../pojets/04-windows-server.md">Consulter le projet →</a>
+                    </article>
+
+                    <article class="project-card" data-search="ssh vpn wireguard sécurité">
+                        <span class="project-tag">SÉCURITÉ</span>
+                        <span class="project-id">05</span>
+                        <h3>SSH et VPN</h3>
+                        <p>Accès distant sécurisé, authentification par clé et tunnel WireGuard.</p>
+                        <a href="../pojets/05-ssh-vpn.md">Consulter le projet →</a>
+                    </article>
+
+                    <article class="project-card" data-search="pare-feu firewall proxy ufw squid">
+                        <span class="project-tag">SÉCURITÉ</span>
+                        <span class="project-id">06</span>
+                        <h3>Pare-feu et proxy</h3>
+                        <p>Filtrage réseau, règles UFW et contrôle d'accès avec Squid.</p>
+                        <a href="../pojets/06-firewall-proxy.md">Consulter le projet →</a>
+                    </article>
+
+                    <article class="project-card" data-search="supervision zabbix snmp monitoring">
+                        <span class="project-tag">SUPERVISION</span>
+                        <span class="project-id">07</span>
+                        <h3>Supervision avec Zabbix</h3>
+                        <p>Surveillance des serveurs, collecte des métriques et alertes.</p>
+                        <a href="../pojets/07-supervision.md">Consulter le projet →</a>
+                    </article>
+
+                    <article class="project-card" data-search="chiffrement openssl certificat pki tls">
+                        <span class="project-tag">CERTIFICATS</span>
+                        <span class="project-id">08</span>
+                        <h3>Chiffrement et certificats</h3>
+                        <p>Autorité de certification locale, certificats et sécurisation HTTPS.</p>
+                        <a href="../pojets/08-certificats.md">Consulter le projet →</a>
+                    </article>
+
+                    <article class="project-card" data-search="python automatisation script réseau">
+                        <span class="project-tag">PYTHON</span>
+                        <span class="project-id">09</span>
+                        <h3>Automatisation avec Python</h3>
+                        <p>Contrôle de connectivité et génération de rapports réseau.</p>
+                        <a href="../pojets/09-python.md">Consulter le projet →</a>
+                    </article>
+
+                    <article class="project-card" data-search="stockage sauvegarde samba rsync fichiers">
+                        <span class="project-tag">STOCKAGE</span>
+                        <span class="project-id">10</span>
+                        <h3>Stockage et sauvegardes</h3>
+                        <p>Partages Samba, gestion des droits, sauvegarde et restauration.</p>
+                        <a href="../pojets/10-stockage.md">Consulter le projet →</a>
+                    </article>
+
+                </div>
+
+                <p id="no-results" class="no-results" hidden>
+                    Aucun projet ne correspond à ta recherche.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="contact">
+            <div class="container contact-content">
+                <p class="eyebrow">ÉCHANGEONS</p>
+                <h2>Me contacter</h2>
+
+                <p>
+                    Pour échanger sur mon parcours, mes projets ou une
+                    opportunité professionnelle, tu peux consulter mon profil GitHub.
+                </p>
+
+                <!-- Remplacer le lien ci-dessous par l'adresse de ton profil GitHub -->
+                <a class="btn btn-primary"
+                   href="https://github.com/ZeroDayTom/Portfolio_ASSR"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Mon GitHub
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>
+                © <span id="year"></span> Portfolio_ASSR
+                · Administration des Systèmes et Réseaux
+            </p>
+            <a href="#accueil">Retour en haut ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>
