@@ -27,8 +27,8 @@ jobs:
         run: |
           mkdir public
           cp -r site/. public/
-          cp -r pojets public/pojets
-          sed -i 's|../pojets/|pojets/|g' public/index.html
+          cp -r projets public/projets
+          sed -i 's|../projets/|projets/|g' public/index.html
 
       - name: Configurer GitHub Pages
         uses: actions/configure-pages@v5
